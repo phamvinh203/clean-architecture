@@ -10,6 +10,7 @@ export 'src/entity/enum/enum.dart';
 export 'src/entity/image_url.dart';
 export 'src/entity/token.dart';
 export 'src/entity/user.dart';
+export 'src/entity/task.dart';
 export 'src/navigation/app_navigator.dart';
 export 'src/navigation/app_popup_info.dart';
 export 'src/navigation/app_route_info.dart';

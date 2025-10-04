@@ -43,6 +43,13 @@ class AppRouter extends $AppRouter {
               AutoRoute(page: MyPageRoute.page, initial: true),
             ],
           ),
+          AutoRoute(
+            page: TodoTab.page,
+            maintainState: true,
+            children: [
+              AutoRoute(page: TodoRoute.page, initial: true),
+            ],
+          )
         ]),
       ];
 }
@@ -60,4 +67,10 @@ class SearchTabPage extends AutoRouter {
 @RoutePage(name: 'MyPageTab')
 class MyPageTabPage extends AutoRouter {
   const MyPageTabPage({super.key});
+}
+
+@RoutePage(name: 'TodoTab')
+
+class TodoTabPage extends AutoRouter {
+  const TodoTabPage({super.key});
 }

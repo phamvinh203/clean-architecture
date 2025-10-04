@@ -50,7 +50,8 @@ enum NotificationType {
 enum BottomTab {
   home(icon: Icon(Icons.home), activeIcon: Icon(Icons.home)),
   search(icon: Icon(Icons.search), activeIcon: Icon(Icons.search)),
-  myPage(icon: Icon(Icons.people), activeIcon: Icon(Icons.people));
+  myPage(icon: Icon(Icons.people), activeIcon: Icon(Icons.people)),
+  todo(icon: Icon(Icons.checklist), activeIcon: Icon(Icons.checklist));
 
   const BottomTab({
     required this.icon,
@@ -67,6 +68,17 @@ enum BottomTab {
         return S.current.search;
       case BottomTab.myPage:
         return S.current.myPage;
+      case BottomTab.todo:
+        return 'Todo';
     }
   }
+}
+
+enum TaskStatus {
+  todo,
+  inProgress,
+  done,
+  delayed;
+
+  static const defaultValue = todo;
 }
